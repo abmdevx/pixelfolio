@@ -139,7 +139,7 @@ export const experienceContent: ExperienceEntry[] = [
   {
     role: "Mobile Application Developer",
     company: "WriteO",
-    period: "Jul 2026 — Present",
+    period: "Jul 2026 — Sep 2026",
     points: [
       "Developing cross-platform apps with React Native.",
       "Building reusable and responsive UI components.",
@@ -151,7 +151,7 @@ export const experienceContent: ExperienceEntry[] = [
   {
     role: "Sales Agent",
     company: "Swift Trucx",
-    period: "Mar 2026 — Present",
+    period: "Mar 2026 — Aug 2026",
     points: [
       "Managed outbound sales and driver outreach.",
       "Identified opportunities for logistics services.",
