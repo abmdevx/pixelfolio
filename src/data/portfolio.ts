@@ -99,32 +99,32 @@ export interface Project {
 
 export const projectsContent: Project[] = [
   {
-    name: "LearnMate — Peer Learning Platform",
+    name: "LearnMate — Study-Partner Matching Platform",
     description:
-      "A skill-based peer learning platform: matches users by skill, and supports real-time collaboration, collaborative learning sessions, coding practice together, and progress tracking.",
-    technologies: ["React", "Redux Toolkit", "Tailwind CSS", "Vite", "Appwrite", "React Router"],
+      "A collaborative learning platform that matches students with compatible study partners by interests, goals, skill level, availability and timezone. Guided onboarding builds a learning profile, mutual likes create matches, and matches unlock private real-time messaging with live notifications.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Appwrite", "Redux Toolkit", "React Router"],
     githubUrl: "https://github.com/abmdevx/learn-mate",
   },
   {
-    name: "Social-Api — YouTube-like Backend",
+    name: "Streamline — Video & Community Platform",
     description:
-      "A production-style backend for a video platform: uploads and management, playlists, subscriptions, likes and comments, plus dashboard analytics built on MongoDB aggregation pipelines.",
-    technologies: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "Postman"],
-    githubUrl: "https://github.com/abmdevx/social-api",
+      "A YouTube- and Twitter-inspired platform built end to end in strict TypeScript: video uploads, channels, playlists, subscriptions, likes, comments, community posts and a creator Studio with analytics powered by MongoDB aggregation pipelines. The API uses JWT access and refresh token rotation with reuse detection in httpOnly cookies, Zod validation, rate limiting and Swagger docs.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Node.js", "Express.js", "MongoDB", "Cloudinary", "Zod", "JWT", "Swagger"],
+    githubUrl: "https://github.com/abmdevx/streamline",
   },
   {
-    name: "DigitalWallet — Secure Wallet App",
+    name: "CollabBoard — Real-time Collaborative Whiteboard",
     description:
-      "A secure wallet application with user authentication, account management, wallet balance tracking, transaction handling, and full transaction history.",
-    technologies: ["React", "Redux Toolkit", "Tailwind CSS", "React Router", "Appwrite", "Vite"],
-    githubUrl: "https://github.com/abmdevx/digital-wallet",
-  },
-  {
-    name: "Collab Whiteboard — Real-time Collaborative Whiteboard",
-    description:
-      "A real-time collaborative drawing board for multi-user brainstorming and idea sharing, with live sync over WebSockets and interactive sketching on HTML Canvas.",
-    technologies: ["React", "Tailwind CSS", "Node.js", "Express.js", "Socket.IO", "Canvas API"],
+      "A real-time whiteboard for sketching, planning and brainstorming in room-based workspaces. It has live collaborator cursors, synchronized undo and redo, save and load, room chat and optional voice chat, with pencil, shapes, arrows and text drawn on an HTML Canvas and synced over Socket.IO. Boards persist in MongoDB, with an in-memory fallback.",
+    technologies: ["React", "Vite", "Zustand", "Tailwind CSS", "Canvas API", "Socket.IO", "Node.js", "Express.js", "MongoDB"],
     githubUrl: "https://github.com/abmdevx/collabboard",
+  },
+  {
+    name: "Eventra — Event Registration System",
+    description:
+      "A full-stack MERN event registration system. Users discover events and register with capacity and duplicate checks, history and cancellation. Admins manage events with owner-assigned permissions, and the owner gets a dedicated administration and audit dashboard. It uses JWT access and refresh tokens with user, admin and owner roles, AI-generated event descriptions via Google Gemini, and interactive OpenAPI docs.",
+    technologies: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JWT", "Zod", "Google Gemini", "Swagger"],
+    githubUrl: "https://github.com/abmdevx/eventra",
   },
 ];
 
